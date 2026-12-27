@@ -1,12 +1,8 @@
 class Solution:
-    def rob(self, nums: List[int]) -> int:
-        prev1=0
-        prev2=0
+    def rob(self, nums: list[int]) -> int:
+        prev2=prev1=0
 
         for num in nums:
-            new_total=max(prev1,prev2+num)
-
-            prev2=prev1
-            prev1=new_total
-        
+            curr=max(prev1,num+prev2)
+            prev2,prev1=prev1,curr
         return prev1
