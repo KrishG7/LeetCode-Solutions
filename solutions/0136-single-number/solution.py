@@ -1,10 +1,6 @@
 class Solution:
-    def singleNumber(self, nums: List[int]) -> int:
-        res=0
-
-        for num in nums:
-            res^=num
-        
-        return res
-
-
+    def singleNumber(self, nums: list[int]) -> int:
+        ans=0
+        for n in nums:
+            ans^=n
+        return ans
