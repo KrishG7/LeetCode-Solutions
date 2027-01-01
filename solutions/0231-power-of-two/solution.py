@@ -1,4 +1,10 @@
 class Solution:
     def isPowerOfTwo(self, n: int) -> bool:
-        return n > 0 and n & (n - 1) == 0
-
+        if n<=0:
+            return False
+        count=0
+        while n:
+            n&=n-1
+            count+=1
+        return count==1
+        
